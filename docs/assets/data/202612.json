@@ -1,0 +1,246 @@
+{
+  "arquivo": "202612.xlsx",
+  "receitas": [
+    {
+      "categoria": "Taxa Condomínio",
+      "subcategoria": "Taxa Ordinária",
+      "descricao": "",
+      "valor": 53332.97
+    },
+    {
+      "categoria": "Taxa Condomínio",
+      "subcategoria": "Descontos",
+      "descricao": "",
+      "valor": -5233.79
+    },
+    {
+      "categoria": "Taxa Extraordinária",
+      "subcategoria": "Taxa Extra",
+      "descricao": "",
+      "valor": 932.49
+    },
+    {
+      "categoria": "Taxa Extraordinária",
+      "subcategoria": "Taxa Extra - Impermeabilização",
+      "descricao": "",
+      "valor": 9014.07
+    },
+    {
+      "categoria": "Outras Taxas",
+      "subcategoria": "Taxa de Água",
+      "descricao": "",
+      "valor": 6757.88
+    },
+    {
+      "categoria": "Receitas Diversas",
+      "subcategoria": "Multas e Juros p/ atraso",
+      "descricao": "",
+      "valor": 60.9
+    },
+    {
+      "categoria": "Acordo",
+      "subcategoria": "Acordo Administrativo",
+      "descricao": "",
+      "valor": 312.13
+    },
+    {
+      "categoria": "Receita de Aplicação",
+      "subcategoria": "Rendimento Financeiro",
+      "descricao": "",
+      "valor": 11.04
+    }
+  ],
+  "despesas": [
+    {
+      "categoria": "Pessoal",
+      "subcategoria": "Terceirização de mão de obra",
+      "descricao": "",
+      "valor": 25465.66
+    },
+    {
+      "categoria": "Pessoal",
+      "subcategoria": "Dias trabalhados - folguista",
+      "descricao": "",
+      "valor": 2616.0
+    },
+    {
+      "categoria": "Consumo Predial",
+      "subcategoria": "Compesa",
+      "descricao": "",
+      "valor": 15276.24
+    },
+    {
+      "categoria": "Consumo Predial",
+      "subcategoria": "Celpe",
+      "descricao": "",
+      "valor": 886.29
+    },
+    {
+      "categoria": "Consumo Predial",
+      "subcategoria": "Gás coletivo",
+      "descricao": "",
+      "valor": 2867.04
+    },
+    {
+      "categoria": "Consumo Predial",
+      "subcategoria": "Energia Solar",
+      "descricao": "",
+      "valor": 2162.1
+    },
+    {
+      "categoria": "Contratos",
+      "subcategoria": "Antena-Portões-Interfones-CFTV",
+      "descricao": "",
+      "valor": 868.1
+    },
+    {
+      "categoria": "Contratos",
+      "subcategoria": "Jardim",
+      "descricao": "",
+      "valor": 350.0
+    },
+    {
+      "categoria": "Contratos",
+      "subcategoria": "Piscina",
+      "descricao": "",
+      "valor": 500.0
+    },
+    {
+      "categoria": "Contratos",
+      "subcategoria": "Assessoria administrativa",
+      "descricao": "",
+      "valor": 1765.5
+    },
+    {
+      "categoria": "Contratos",
+      "subcategoria": "Leitura de consumo de água",
+      "descricao": "",
+      "valor": 708.7
+    },
+    {
+      "categoria": "Contratos",
+      "subcategoria": "Assessoria síndico profissional",
+      "descricao": "",
+      "valor": 1700.0
+    },
+    {
+      "categoria": "Administrativas",
+      "subcategoria": "Telefonia",
+      "descricao": "",
+      "valor": 144.47
+    },
+    {
+      "categoria": "Conservação",
+      "subcategoria": "Seguro predial",
+      "descricao": "",
+      "valor": 1095.17
+    },
+    {
+      "categoria": "Conservação",
+      "subcategoria": "Material hidráulico",
+      "descricao": "",
+      "valor": 41.0
+    },
+    {
+      "categoria": "Conservação",
+      "subcategoria": "Serviços prestados",
+      "descricao": "",
+      "valor": 80.0
+    },
+    {
+      "categoria": "Administrativas",
+      "subcategoria": "Xerox/Correios",
+      "descricao": "",
+      "valor": 22.66
+    },
+    {
+      "categoria": "Administrativas",
+      "subcategoria": "Material expediente",
+      "descricao": "",
+      "valor": 79.2
+    },
+    {
+      "categoria": "Administrativas",
+      "subcategoria": "Transporte - Taxi - Ônibus",
+      "descricao": "",
+      "valor": 50.0
+    },
+    {
+      "categoria": "Obras/Reformas",
+      "subcategoria": "Despesas taxa extra",
+      "descricao": "",
+      "valor": 10000.0
+    },
+    {
+      "categoria": "Outras Despesas",
+      "subcategoria": "Decoração festas",
+      "descricao": "",
+      "valor": 409.0
+    },
+    {
+      "categoria": "Financeiras",
+      "subcategoria": "Tarifas de cobranças",
+      "descricao": "",
+      "valor": 432.0
+    },
+    {
+      "categoria": "Financeiras",
+      "subcategoria": "Despesas bancárias",
+      "descricao": "",
+      "valor": 54.86
+    },
+    {
+      "categoria": "Financeiras",
+      "subcategoria": "Cesta de serviço manutenção de conta",
+      "descricao": "",
+      "valor": 125.0
+    }
+  ],
+  "totais": {
+    "total_receitas": 65187.69,
+    "total_despesas": 67698.99,
+    "saldo": -2511.3
+  },
+  "resumo_financeiro": {
+    "periodo": {
+      "inicio": "2026-10-01",
+      "fim": "2026-10-31"
+    },
+    "contas": [
+      {
+        "nome": "Conta Digital PJBank",
+        "saldo_anterior": 0.0,
+        "creditos": 0.0,
+        "debitos": 0.0,
+        "saldo_final": 0.0
+      },
+      {
+        "nome": "CEF 1031 / 00004005-0",
+        "saldo_anterior": 7249.43,
+        "creditos": 65176.65,
+        "debitos": 67698.99,
+        "saldo_final": 4727.09
+      },
+      {
+        "nome": "Aplicação",
+        "saldo_anterior": 110.07,
+        "creditos": 1.04,
+        "debitos": 0.0,
+        "saldo_final": 111.11
+      },
+      {
+        "nome": "Conta Investimento CDB Flex - Fundo de Reserva",
+        "saldo_anterior": 1125.94,
+        "creditos": 10.0,
+        "debitos": 0.0,
+        "saldo_final": 1135.94
+      }
+    ],
+    "total": {
+      "saldo_anterior": 8485.44,
+      "creditos": 65187.69,
+      "debitos": 67698.99,
+      "saldo_final": 5974.14
+    }
+  }
+}

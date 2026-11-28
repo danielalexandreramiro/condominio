@@ -427,7 +427,14 @@
                 "
               >
                 <strong>
-                  {{ conta.valores[mes] || 0 | currency: "BRL" }}
+                  <!-- {{ conta.valores[mes] || 0 | currency: "BRL" }} -->
+                    <ng-container *ngIf="conta.valores[mes] !== undefined; else pendente">
+  {{ conta.valores[mes] | currency: "BRL" }}
+</ng-container>
+
+<ng-template #pendente>
+  <span class="text-warning">Pendente</span>
+</ng-template>
                 </strong>
               </td>
             </tr>

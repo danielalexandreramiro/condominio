@@ -453,8 +453,6 @@ this.calcularResumoPeriodo();
     this.totalReceitasPeriodo -
     this.totalDespesasPeriodo;
 }
-
-
 calcularResumoFinanceiroPeriodo() {
 
   this.totalSaldoAnterior = 0;
@@ -466,20 +464,18 @@ calcularResumoFinanceiroPeriodo() {
     return;
   }
 
-  // ordenar meses
   const mesesOrdenados = [...this.mesesSelecionados].sort();
 
-  // PRIMEIRO mês selecionado
+  // Saldo anterior do primeiro mês
   const primeiroMes = mesesOrdenados[0];
 
   const resumoInicial =
     this.resumosFinanceiros?.[primeiroMes]?.total;
 
-  // saldo inicial = somente do primeiro mês
   this.totalSaldoAnterior =
     resumoInicial?.saldo_anterior || 0;
 
-  // soma créditos e débitos do período
+  // Somatório de créditos e débitos do período
   for (const mes of mesesOrdenados) {
 
     const resumo = this.resumosFinanceiros?.[mes]?.total;
@@ -490,16 +486,63 @@ calcularResumoFinanceiroPeriodo() {
 
     this.totalCreditos += resumo.creditos || 0;
     this.totalDebitos += resumo.debitos || 0;
-
   }
 
-  // saldo final acumulado do período
-  this.totalSaldoFinal =
-    this.totalSaldoAnterior
-    + this.totalCreditos
-    - this.totalDebitos;
+  // Saldo final declarado no último mês
+  const ultimoMes = mesesOrdenados[mesesOrdenados.length - 1];
 
+  const resumoFinal =
+    this.resumosFinanceiros?.[ultimoMes]?.total;
+
+  this.totalSaldoFinal =
+    resumoFinal?.saldo_final || 0;
 }
+
+// calcularResumoFinanceiroPeriodo() {
+
+//   this.totalSaldoAnterior = 0;
+//   this.totalCreditos = 0;
+//   this.totalDebitos = 0;
+//   this.totalSaldoFinal = 0;
+
+//   if (!this.mesesSelecionados.length) {
+//     return;
+//   }
+
+//   // ordenar meses
+//   const mesesOrdenados = [...this.mesesSelecionados].sort();
+
+//   // PRIMEIRO mês selecionado
+//   const primeiroMes = mesesOrdenados[0];
+
+//   const resumoInicial =
+//     this.resumosFinanceiros?.[primeiroMes]?.total;
+
+//   // saldo inicial = somente do primeiro mês
+//   this.totalSaldoAnterior =
+//     resumoInicial?.saldo_anterior || 0;
+
+//   // soma créditos e débitos do período
+//   for (const mes of mesesOrdenados) {
+
+//     const resumo = this.resumosFinanceiros?.[mes]?.total;
+
+//     if (!resumo) {
+//       continue;
+//     }
+
+//     this.totalCreditos += resumo.creditos || 0;
+//     this.totalDebitos += resumo.debitos || 0;
+
+//   }
+
+//   // saldo final acumulado do período
+//   this.totalSaldoFinal =
+//     this.totalSaldoAnterior
+//     + this.totalCreditos
+//     - this.totalDebitos;
+
+// }
 getColor(index: number): string {
 
   const cores = [
